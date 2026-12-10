@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Bug Bounty Recon Report</title>
+<style>
+body { font-family: Arial; background: #101820; color: white; padding: 25px; }
+h1 { color: #00ff99; }
+h2 { color: #00ccff; }
+pre { background: #202b36; padding: 15px; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<h1>Bug Bounty Recon Report</h1>
+<p>Target: example.com</p>
+<p>Generated: 2026-12-10T05:11:56.967460+00:00</p>
+<h2>DNS Enumeration</h2><pre>{&#x27;A&#x27;: [&#x27;104.20.23.154&#x27;, &#x27;172.66.147.243&#x27;], &#x27;AAAA&#x27;: [&#x27;2606:4700:9ad5:72db:f2ef:0:ef6b:ff98&#x27;], &#x27;MX&#x27;: [&#x27;0 .&#x27;], &#x27;NS&#x27;: [&#x27;elliott.ns.cloudflare.com.&#x27;, &#x27;hera.ns.cloudflare.com.&#x27;], &#x27;TXT&#x27;: [&#x27;&quot;v=spf1 -all&quot;&#x27;, &#x27;&quot;_k2n1y4vw3qtb4skdx9e7dxt97qrmmq9&quot;&#x27;]}</pre><h2>WHOIS Information</h2><pre>{&#x27;registrar&#x27;: &#x27;RESERVED-Internet Assigned Numbers Authority&#x27;, &#x27;creation_date&#x27;: &#x27;1995-08-14 04:00:00+00:00&#x27;, &#x27;expiration_date&#x27;: &#x27;2027-08-13 04:00:00+00:00&#x27;, &#x27;name_servers&#x27;: &quot;[&#x27;ELLIOTT.NS.CLOUDFLARE.COM&#x27;, &#x27;HERA.NS.CLOUDFLARE.COM&#x27;]&quot;}</pre><h2>Security Headers</h2><pre>{&#x27;Content-Security-Policy&#x27;: &#x27;Missing&#x27;, &#x27;Strict-Transport-Security&#x27;: &#x27;Missing&#x27;, &#x27;X-Content-Type-Options&#x27;: &#x27;Missing&#x27;, &#x27;X-Frame-Options&#x27;: &#x27;Missing&#x27;, &#x27;Referrer-Policy&#x27;: &#x27;Missing&#x27;, &#x27;Permissions-Policy&#x27;: &#x27;Missing&#x27;}</pre><h2>SSL Certificate</h2><pre>{&#x27;issuer&#x27;: &quot;(((&#x27;countryName&#x27;, &#x27;US&#x27;),), ((&#x27;organizationName&#x27;, &#x27;SSL Corporation&#x27;),), ((&#x27;commonName&#x27;, &#x27;Cloudflare TLS Issuing ECC CA 3&#x27;),))&quot;, &#x27;expires&#x27;: &#x27;2027-02-22 23:53:08+00:00&#x27;, &#x27;days_remaining&#x27;: 74}</pre></body></html>
